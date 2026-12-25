@@ -5,7 +5,7 @@ description: Calm, premium scroll and load animation system for marketing sites 
 
 # Scroll reveal motion
 
-A small motion system first built for the Margin marketing site (v1, then reused in v2). One client component plus a block of CSS. No GSAP, no Framer Motion. Everything runs on `transform`, `opacity` and `clip-path`, so it stays at 60fps.
+A small motion system first built for the Notisse marketing site (v1, then reused in v2). One client component plus a block of CSS. No GSAP, no Framer Motion. Everything runs on `transform`, `opacity` and `clip-path`, so it stays at 60fps.
 
 ## Principles (why it feels premium, not busy)
 

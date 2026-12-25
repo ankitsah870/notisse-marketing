@@ -7,10 +7,3 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# GO-LIVE ONLY. Turn this on after notisse.in opens the site and shows a padlock.
-# Switched on too early, margin-review.netlify.app would send visitors to a page that does not exist yet.
-# [[redirects]]
-#   from = "https://margin-review.netlify.app/*"
-#   to = "https://notisse.in/:splat"
-#   status = 301
-#   force = true
