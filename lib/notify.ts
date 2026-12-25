@@ -58,7 +58,7 @@ function renderAlertHtml({ subject, text, replyTo, heading, fields, bodyText, ct
 <body style="margin:0;padding:0;background:#d8dae3;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;color:#15161a;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#d8dae3;padding:0;"><tr><td align="center" bgcolor="#d8dae3" background="https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=1000&q=70" style="background:#d8dae3 url(https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=1000&q=70) center/cover no-repeat;padding:48px 16px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#ffffff;border:1px solid #c9ccd8;border-radius:16px;box-shadow:0 8px 28px rgba(21,22,26,0.12);">
-<tr><td style="padding:28px 28px 0;font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#15161a;">margin<span style="color:#2457f5;">.</span></td></tr>
+<tr><td style="padding:28px 28px 0;font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#15161a;">notisse<span style="color:#2457f5;">.</span></td></tr>
 <tr><td style="padding:10px 28px 0;font-size:22px;line-height:28px;font-weight:600;letter-spacing:-0.02em;color:#15161a;">${title}</td></tr>
 <tr><td style="padding:0 28px;">${fieldRows}${messageHtml}</td></tr>
 ${
@@ -68,7 +68,7 @@ ${
 }
 <tr><td style="padding:24px 28px 28px;">
   <div style="border-top:1px solid #ededf1;padding-top:16px;font-size:12px;line-height:18px;color:#5f626c;">
-    Sent from your Margin website form.
+    Sent from your Notisse website form.
   </div>
 </td></tr>
 </table></td></tr></table>
@@ -105,7 +105,7 @@ export async function sendFounderAlert(msg: NotifyMessage): Promise<AlertResult>
         method: "POST",
         headers: { "api-key": brevoKey, "Content-Type": "application/json" },
         body: JSON.stringify({
-          sender: { name: "Margin Website", email: fromEmail },
+          sender: { name: "Notisse Website", email: fromEmail },
           to: [{ email: toEmail }],
           ...(replyTo ? { replyTo: { email: replyTo } } : {}),
           subject,
@@ -134,7 +134,7 @@ export async function sendFounderAlert(msg: NotifyMessage): Promise<AlertResult>
         headers: { "Content-Type": "application/json", Accept: "application/json" },
         body: JSON.stringify({
           access_key: web3Key,
-          from_name: "Margin Website",
+          from_name: "Notisse Website",
           subject,
           message: text,
           ...(replyTo ? { replyto: replyTo, email: replyTo } : {}),
@@ -154,14 +154,14 @@ export async function sendFounderAlert(msg: NotifyMessage): Promise<AlertResult>
     process.env.RESEND_FROM_EMAIL?.trim() ||
     (process.env.NOTIFY_FROM_EMAIL && !/@(outlook|hotmail|live|gmail|yahoo)\./i.test(process.env.NOTIFY_FROM_EMAIL)
       ? process.env.NOTIFY_FROM_EMAIL.trim()
-      : "onboarding@resend.dev");
+      : bookingEmail);
   if (!delivered && resendKey && toEmail) {
     try {
       const res = await fetch("https://api.resend.com/emails", {
         method: "POST",
         headers: { Authorization: `Bearer ${resendKey}`, "Content-Type": "application/json" },
         body: JSON.stringify({
-          from: `Margin <${resendFrom}>`,
+          from: `Notisse <${resendFrom}>`,
           to: [toEmail],
           ...(replyTo ? { reply_to: replyTo } : {}),
           subject,

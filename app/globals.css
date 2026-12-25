@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Margin tokens.
+/* Notisse tokens.
    Neutrals carry the layout (grey page, white sheet, soft grey cards).
    Colour only means something: pin = shared feedback, note = internal, done = resolved. */
 @theme {

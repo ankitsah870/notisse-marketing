@@ -58,12 +58,12 @@ export async function POST(req: Request) {
     );
   }
 
-  const subject = `[Margin] ${TOPICS[topic]} — ${name}`;
+  const subject = `[Notisse] ${TOPICS[topic]} — ${name}`;
   const text = `Topic: ${TOPICS[topic]}\nName: ${name}\nEmail: ${email}\n\nMessage:\n${message}`;
 
   if (!hasAlertChannel()) {
     const fallbackMailto = bookingUrl(subject, [`Name: ${name}`, `Reply email: ${email}`, "", message]);
-    console.info(`[contact-fallback] ${subject} (${email})`);
+    console.error(`[contact-lost-risk] no mail channel set. ${subject} <${email}>\n${message}`);
     return NextResponse.json(
       {
         fallback: true,
@@ -97,6 +97,7 @@ export async function POST(req: Request) {
     );
   }
   if (!sent.ok) {
+    console.error(`[contact-lost-risk] mail send failed. ${subject} <${email}>\n${message}`);
     const fallbackMailto = bookingUrl(subject, [`Name: ${name}`, `Reply email: ${email}`, "", message]);
     return NextResponse.json(
       {

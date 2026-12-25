@@ -41,9 +41,10 @@ export async function POST(req: Request) {
     const result = await joinFounding(email, source);
     if (result) revalidateTag("founding-spots");
 
+    let alertOk = false;
     if (hasAlertChannel()) {
-      await sendFounderAlert({
-        subject: `[Margin Waitlist] New sign-up: ${email}`,
+      alertOk = (await sendFounderAlert({
+        subject: `[Notisse Waitlist] New sign-up: ${email}`,
         heading: "New waitlist sign-up",
         fields: [
           { label: "Email", value: email, href: `mailto:${email}` },
@@ -52,7 +53,13 @@ export async function POST(req: Request) {
         text: `Email: ${email}\nSelection: ${source ?? "general"}`,
         replyTo: email,
         ctaLabel: "Email this subscriber",
-      });
+      })).ok;
+    }
+
+    if (!alertOk) console.error(`[waitlist-alert-failed] ${email} (${source ?? "unknown"}) stored=${Boolean(result)}`);
+    // Never tell a visitor "done" when the address was neither stored nor emailed to us.
+    if (!result && !alertOk && process.env.NODE_ENV === "production") {
+      return NextResponse.json({ error: "We couldn't save your email just now. Try again in a moment." }, { status: 503 });
     }
 
     return NextResponse.json({

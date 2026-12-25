@@ -8,8 +8,8 @@ import { pageMeta } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta(
   "/",
-  "Margin: website feedback tool for client reviews",
-  "Pay for your projects, not your clients. Pin client feedback straight onto live websites, web apps, mobile apps, images and PDFs.",
+  "Notisse: website feedback tool for client reviews",
+  "Collect clear client feedback on websites, Android apps, images and PDFs in one place. Clients need no account. Free to start.",
   true,
 );
 

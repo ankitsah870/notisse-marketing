@@ -18,7 +18,7 @@ export const audiences: Audience[] = [
     slug: "agencies",
     name: "Agencies",
     summary: "Manage feedback across every client project, website and design deliverable.",
-    title: "Margin for agencies",
+    title: "Notisse for agencies",
     lede: "Many clients, many projects, one place where all their feedback lands. Keep your team’s conversations private and show clients only what they need to see.",
     before: [
       "Client feedback arrives by email, WhatsApp and screenshots.",
@@ -46,7 +46,7 @@ export const audiences: Audience[] = [
     slug: "freelancers",
     name: "Freelancers",
     summary: "Give clients a clear way to review your work and ask for changes.",
-    title: "Margin for freelancers",
+    title: "Notisse for freelancers",
     lede: "Send one link instead of explaining how to give feedback. Your client pins comments on the work, and you see exactly what to change.",
     before: [
       "“Can you make it pop more?” with no idea where.",
@@ -72,9 +72,9 @@ export const audiences: Audience[] = [
   {
     slug: "design-teams",
     name: "Design teams",
-    summary: "Collect visual feedback on live websites, mobile apps, images and PDFs.",
-    title: "Margin for design teams",
-    lede: "Review live websites, web apps, mobile apps, images and PDFs in one consistent workspace. Critique in context and keep decisions next to the work.",
+    summary: "Collect visual feedback on live websites, Android apps, images and PDFs.",
+    title: "Notisse for design teams",
+    lede: "Review live websites, web apps, Android apps, images and PDFs in one consistent workspace. Critique in context and keep decisions next to the work.",
     before: [
       "Critique notes live in a doc nobody reopens.",
       "Stakeholder feedback comes in five formats.",
@@ -99,9 +99,9 @@ export const audiences: Audience[] = [
   {
     slug: "product-teams",
     name: "Product teams",
-    summary: "Review live web apps, dashboards and mobile apps, and follow every issue through to resolution.",
-    title: "Margin for product teams",
-    lede: "Review the live web apps, dashboards and mobile apps you are shipping, flag issues where they appear, and follow every comment until it is resolved.",
+    summary: "Review live web apps, dashboards and Android apps, and follow every issue through to resolution.",
+    title: "Notisse for product teams",
+    lede: "Review the live web apps, dashboards and Android apps you are shipping, flag issues where they appear, and follow every comment until it is resolved.",
     before: [
       "Review comments scattered across chat threads.",
       "Screenshots without enough context to act on.",

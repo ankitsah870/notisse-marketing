@@ -54,7 +54,7 @@ export function WhoItsFor() {
 const principles = [
   { title: "Internal notes stay internal", body: "Notes marked internal are visible to your team only, kept apart from client-visible comments." },
   { title: "Clients see what you share", body: "Your client sees the comments shared with them and can reply in those threads." },
-  { title: "You choose when a review runs", body: "A live review starts only when you turn it on, and you can pause, resume or end it at any time." },
+  { title: "You choose when a review runs", body: "You decide when a review starts and can pause or end it any time." },
   { title: "Only on the work you share", body: "You see which workspace is active and keep feedback strictly on the sites, apps and files you choose." },
 ];
 
@@ -95,7 +95,7 @@ export function Trust() {
 /* ---------- 11 Get started ---------- */
 
 const startSteps = [
-  { title: "Create a project", body: "Add the live website, web app, mobile app, image or PDF you want reviewed." },
+  { title: "Create a project", body: "Add the live website, web app, Android app, image or PDF you want reviewed." },
   { title: "Ask for access or claim a seat", body: "Write in once and we set up your workspace with everything needed for your team and clients." },
   { title: "Collect and close feedback", body: "Clients pin what needs changing with no account required, and you move each note to Done." },
 ];
@@ -131,15 +131,15 @@ export function GetStarted() {
 
 /* ---------- 12 FAQ ---------- */
 
-/** Answers state only what Margin does today; links point to the part of the site that shows it. */
+/** Answers state only what Notisse does today; links point to the part of the site that shows it. */
 export const faqs: FaqItem[] = [
   {
-    q: "What is Margin?",
-    a: "Margin is a visual feedback workspace. Your team and your clients click the exact spot on a live website, web app, mobile app, image or PDF, discuss changes in threads and track each one until it’s Done.",
+    q: "What is Notisse?",
+    a: "Notisse is a visual feedback workspace. Your team and your clients click the exact spot on a live website, web app, Android app, image or PDF, discuss changes in threads and track each one until it’s Done.",
   },
   {
-    q: "What can I review with Margin?",
-    a: "Live websites, web apps, mobile app builds, images and PDFs—all with the same numbered pins, private team notes and Review Board.",
+    q: "What can I review with Notisse?",
+    a: "Live websites, web apps, Android apps, images and PDFs—all with the same numbered pins, private team notes and Review Board.",
     link: { href: "/product", label: "See every review type" },
   },
   {
@@ -148,27 +148,23 @@ export const faqs: FaqItem[] = [
     link: { href: "/product#websites", label: "Website reviews" },
   },
   {
-    q: "How are live reviews set up once I ask for access?",
-    a: "When you ask for access or claim a seat, we send your workspace invite along with everything needed to start: a lightweight browser review tool for live websites and web apps (sent directly until our Chrome Web Store listing is live), our Android in-app kit for mobile builds, and zero-install guest links for images and PDFs.",
-  },
-  {
     q: "Can I review web applications and dashboards?",
     a: "Yes. Reviewers pin comments straight onto live charts, tables, filters and forms, and every note lands on the same Review Board.",
     link: { href: "/product#web-apps", label: "Web app reviews" },
   },
   {
-    q: "Can I review mobile applications?",
-    a: "Yes. Testers send pinned visual feedback straight from your live Android app build to your Review Board without taking and sending manual screenshots.",
-    link: { href: "/product#mobile-apps", label: "Mobile app reviews" },
+    q: "Can I review mobile apps?",
+    a: "Yes, for Android apps. Testers pin their comments right on the app screen, and every note lands on your Review Board.",
+    link: { href: "/product#mobile-apps", label: "Android app reviews" },
   },
   {
     q: "Can I review images and PDFs?",
-    a: "Yes. Upload an image and reviewers pin comments to the exact area they mean. In PDFs, comments point to specific areas on specific pages, with nothing to install.",
+    a: "Yes. Upload an image and reviewers pin comments to the exact area they mean. In PDFs, comments point to specific areas on specific pages, with no sign-up needed.",
     link: { href: "/product#images", label: "Image and PDF reviews" },
   },
   {
-    q: "Do my clients need a Margin account?",
-    a: "No. Clients never pay or create an account—they review images and PDFs through a single guest link, and live websites using the review setup we include when you onboard.",
+    q: "Do my clients need a Notisse account?",
+    a: "No. Clients never pay or create an account. They open your link and comment.",
   },
   {
     q: "Can clients see internal notes?",
@@ -181,7 +177,7 @@ export const faqs: FaqItem[] = [
     link: { href: "/#review-board", label: "See the Review Board" },
   },
   {
-    q: "How do I get started with Margin?",
+    q: "How do I get started with Notisse?",
     a: `Ask for free access (one project and unlimited client guests, no card needed) or claim a founding lifetime seat for ₹${offer.inr.toLocaleString("en-IN")} ($${offer.price}). Write in once and we’ll send your login and onboarding setup.`,
     link: { href: "/pricing", label: "See pricing" },
   },

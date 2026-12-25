@@ -9,8 +9,8 @@ import { pageMeta } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta(
   "/product",
-  "Product: feedback on live websites, apps, images and PDFs",
-  "Pin client feedback on live websites, web apps, mobile apps, images and PDFs, keep team notes private and track every change to done.",
+  "Product: feedback on websites, apps, images, PDFs",
+  "Collect clear client feedback on websites, web apps, Android apps, images and PDFs. Keep team notes private and track every change to done.",
 );
 
 export default function V2Product() {
@@ -20,8 +20,7 @@ export default function V2Product() {
         <Label>Product</Label>
         <Display as="h1" id="product-title" lead="One workspace" rest="for every review." className="hero-words mt-6 max-w-[11ch]" />
         <p className="hero-rise mt-8 max-w-lg text-[1.125rem] text-ink-soft [--d:450ms]">
-          Live websites, web apps, mobile apps, images and PDFs are all reviewed the same way: pin the spot, talk it
-          through, close it.
+          Collect clear feedback on websites, Android apps, images and PDFs in one place. Every note sits on the spot it is about, so everyone knows what to change.
         </p>
       </Band>
 

@@ -62,16 +62,16 @@ export const reviewTypes: ReviewType[] = [
   },
   {
     slug: "mobile-apps",
-    tab: "Mobile apps",
-    title: "Mobile app reviews",
-    lede: "Testers tap the exact spot inside your live mobile build and send visual notes straight to your Review Board.",
+    tab: "Android apps",
+    title: "Android app reviews",
+    lede: "Testers tap the exact spot inside your Android build and send visual notes straight to your Review Board.",
     stageCaption:
       "Each comment is pinned to a spot on the app screen, so “the button on the login screen” never needs explaining again.",
-    linkLabel: "More on mobile app reviews",
+    linkLabel: "More on Android app reviews",
     points: [
       {
         title: "Live in-app feedback",
-        body: "Reviewers capture and pin issues directly from the running app—no taking and emailing manual screenshots.",
+        body: "Testers pin issues right on the app screen, so nobody has to take and email screenshots.",
       },
       {
         title: "Point at the problem",
@@ -82,7 +82,7 @@ export const reviewTypes: ReviewType[] = [
         body: "App comments land on the same Review Board as everything else, with the same statuses from To do to Done.",
       },
     ],
-    railNote: "Designed for live Android builds—offline notes save on the phone and sync once connected.",
+    railNote: "Designed for Android apps. Offline notes are saved on the phone and sent when it's back online.",
   },
   {
     slug: "images",

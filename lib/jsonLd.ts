@@ -7,15 +7,15 @@ const lifetime = (name: string, price: number, priceCurrency: "INR" | "USD") => 
 export const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    { "@type": "Organization", "@id": `${base}/#org`, name: "Margin", url: base, logo: `${base}/icon.svg` },
-    { "@type": "WebSite", "@id": `${base}/#site`, name: "Margin", url: base, publisher: { "@id": `${base}/#org` } },
+    { "@type": "Organization", "@id": `${base}/#org`, name: "Notisse", url: base, logo: `${base}/icon.svg` },
+    { "@type": "WebSite", "@id": `${base}/#site`, name: "Notisse", url: base, publisher: { "@id": `${base}/#org` } },
     {
       "@type": "SoftwareApplication",
-      name: "Margin",
+      name: "Notisse",
       url: base,
       applicationCategory: "BusinessApplication",
       operatingSystem: "Web",
-      description: "Visual feedback tool for live websites, web apps, mobile apps, images and PDFs. Pin comments to the work, keep team notes private and track every change to done.",
+      description: "Collect clear client feedback on websites, web apps, Android apps, images and PDFs in one place. Keep team notes private and track every change to done.",
       publisher: { "@id": `${base}/#org` },
       offers: [
         lifetime("Free", 0, "INR"),

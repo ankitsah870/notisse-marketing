@@ -9,8 +9,8 @@ import { pageMeta } from "@/lib/site";
 
 export const metadata: Metadata = pageMeta(
   "/contact",
-  "Contact Margin: ask for access or claim a seat",
-  "Write once to request free workspace access, claim a Founding lifetime seat, or ask a question about Margin.",
+  "Contact Notisse: ask for access or claim a seat",
+  "Write once to request free workspace access, claim a Founding lifetime seat, or ask a question about Notisse.",
 );
 
 export default function ContactPage() {
@@ -30,7 +30,7 @@ export default function ContactPage() {
             className="hero-words [text-box:trim-start_cap_alphabetic]"
           />
           <p className="hero-rise mt-6 max-w-md text-[1.0625rem] text-ink-soft [--d:450ms]">
-            Ask for free access, claim one of the {offer.spots} Founding lifetime seats, or ask anything about using Margin with your clients.
+            Ask for free access, claim one of the {offer.spots} Founding lifetime seats or {offer.studioSpots} Studio forever seats, or ask anything about using Notisse with your clients.
           </p>
           <div className="hero-rise mt-8 space-y-3 border-t border-rule pt-6 text-sm text-ink-soft [--d:600ms]">
             <p>

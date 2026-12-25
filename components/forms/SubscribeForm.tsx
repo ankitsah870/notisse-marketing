@@ -108,7 +108,7 @@ export function SubscribeForm() {
               You’re on the {state.plan === "studio" ? "Studio" : "Solo"} waitlist.
             </h2>
             <p className="mt-2 text-[0.9375rem] text-ink-soft">
-              We’ll email <span className="font-medium text-ink">{state.email}</span> as soon as monthly plans open.
+              We’ll email <span className="font-medium text-ink">{state.email}</span> the day monthly plans open.
             </p>
             <p className="mt-6 border-t border-rule pt-5 text-sm text-ink-soft">
               Prefer not to wait?{" "}

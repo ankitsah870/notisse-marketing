@@ -55,7 +55,7 @@ export function InternalLabel() {
 }
 
 /**
- * A comment as it appears in Margin: pin number, author, text, replies.
+ * A comment as it appears in Notisse: pin number, author, text, replies.
  * Internal notes get the highlighter treatment and never carry the shared colour.
  */
 export function Comment({

@@ -2,7 +2,7 @@
  * The sales/contact email stays server/fallback-only while buttons navigate cleanly inside the site to /contact.
  * UPI details are only ever sent privately by reply (never placed on the website).
  */
-export const bookingEmail: string = "ankitsah.design@outlook.com";
+export const bookingEmail: string = "hello@notisse.in";
 
 export function bookingUrl(subject: string, lines: string[]) {
   if (!bookingEmail) return null;

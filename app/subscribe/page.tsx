@@ -9,7 +9,7 @@ import { pageMeta } from "@/lib/site";
 export const metadata: Metadata = pageMeta(
   "/subscribe",
   "Join the Solo & Studio waitlist",
-  "Join the waitlist to get notified as soon as Margin Solo and Studio monthly plans open.",
+  "Join the waitlist to get notified as soon as Notisse Solo and Studio monthly plans open.",
 );
 
 export default function SubscribePage() {
@@ -29,7 +29,7 @@ export default function SubscribePage() {
             className="hero-words [text-box:trim-start_cap_alphabetic]"
           />
           <p className="hero-rise mt-6 max-w-md text-[1.0625rem] text-ink-soft [--d:450ms]">
-            Solo and Studio monthly plans open soon. Pick the plan that fits your team and we’ll email you first on launch day.
+            Solo and Studio monthly plans open at launch. Join the list and we’ll email you the day they open.
           </p>
           <div className="hero-rise mt-8 space-y-2 border-t border-rule pt-6 text-sm text-ink-soft [--d:600ms]">
             <p>

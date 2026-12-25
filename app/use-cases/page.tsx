@@ -20,13 +20,13 @@ export default function V2UseCases() {
         <Label>Use cases</Label>
         <Display as="h1" id="cases-title" lead="Made for people" rest="who share work." className="hero-words mt-6 max-w-[11ch]" />
         <p className="hero-rise mt-8 max-w-lg text-[1.125rem] text-ink-soft [--d:450ms]">
-          Whoever you show work to, Margin gives them one clear place to say what should change.
+          Whoever you show work to, Notisse gives them one clear place to say what should change.
         </p>
       </Band>
 
       <Band labelledBy="cases-list" plain>
         <h2 id="cases-list" className="sr-only">
-          Who uses Margin
+          Who uses Notisse
         </h2>
         <div className="border-b border-rule">
           {audiences.map((a, i) => (

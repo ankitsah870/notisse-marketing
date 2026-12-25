@@ -23,7 +23,7 @@ export const tile =
 
 /* ---------- 02 Hero ---------- */
 
-/** The signature moment: Margin's dashed outline marks "exactly" and a pin lands on it. */
+/** The signature moment: Notisse's dashed outline marks "exactly" and a pin lands on it. */
 function HeroTitle() {
   const [before, next] = maskWords("Feedback,", 0);
   const [after] = maskWords("where it belongs.", next + 1);
@@ -76,7 +76,7 @@ export function Hero() {
           <p className="hero-rise text-[0.75rem] font-medium uppercase tracking-[0.14em] text-white/85">
             Visual feedback for digital work
           </p>
-          {/* A small review indicator, like the one Margin shows during a review, with the note stacked under it so they never overlap. */}
+          {/* A small review indicator, like the one Notisse shows during a review, with the note stacked under it so they never overlap. */}
           <div className="hidden flex-col items-end gap-4 sm:flex">
             <p className="hero-rise flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-xs text-white/90 ring-1 ring-white/20 backdrop-blur [--d:900ms]">
               <span aria-hidden className="size-2 rounded-full bg-[#4ade80]" />{" "}
@@ -102,9 +102,7 @@ export function Hero() {
           <div className="hero-rise mt-10 grid gap-8 [--d:700ms] lg:grid-cols-[1fr_auto] lg:items-end">
             <div className="max-w-xl">
               <p className="text-[1.0625rem] text-white/90">
-                Pin feedback straight onto live websites, web apps, mobile apps,
-                images and PDFs. Your client clicks the exact spot, leaves a
-                note, and never needs an account.
+                Collect clear client feedback on websites, web apps, Android apps, images and PDFs, all in one place. Clients click the spot they mean, with nothing to learn.
               </p>
               <p className="mt-4 text-sm text-white/65">
                 Pay for your projects, not your clients. Your client clicks the spot they mean. You see what to change,
@@ -119,7 +117,7 @@ export function Hero() {
   );
 }
 
-/* ---------- 03 Why Margin ---------- */
+/* ---------- 03 Why Notisse ---------- */
 
 export function WhyMargin() {
   return (
@@ -127,18 +125,18 @@ export function WhyMargin() {
       {/* Two columns of equal height: the image stretches to the text, so the section has no downward slope. */}
       <div className="grid gap-10 lg:grid-cols-[1.7fr_1fr] lg:gap-16">
         <div>
-          <Label>Why Margin</Label>
+          <Label>Why Notisse</Label>
           <h2 id="why-title" className="sr-only">
             Why clients’ feedback goes missing
           </h2>
           <ScrubText
             className="mt-6 text-[clamp(1.75rem,1.35rem+1.5vw,2.75rem)] font-medium leading-[1.15] tracking-[-0.03em] text-ink"
             lead="Clients don’t give bad feedback. They give it in the wrong place."
-            rest="Margin keeps every comment on the work it’s about."
+            rest="Notisse keeps every comment on the work it’s about."
           />
           <p className="mt-8 max-w-xl text-[1.0625rem] text-ink-soft">
             Feedback gets scattered across emails, screenshots and
-            conversations. Margin keeps every comment connected to the work it’s
+            conversations. Notisse keeps every comment connected to the work it’s
             about, so teams can understand what needs to change and move forward
             with clarity.
           </p>
@@ -178,13 +176,13 @@ const types: { slug: string; name: string; body: string }[] = [
   },
   {
     slug: "mobile-apps",
-    name: "Mobile apps",
-    body: "Testers tap the exact spot inside your live mobile build and send visual notes straight to your board.",
+    name: "Android apps",
+    body: "Testers tap the exact spot inside your Android build and send visual notes straight to your board.",
   },
   {
     slug: "images",
     name: "Images",
-    body: "Share mockups and comps and let clients pin comments right on the pixel, with nothing to install.",
+    body: "Share mockups and comps and let clients pin comments right on the pixel, with no sign-up needed.",
   },
   {
     slug: "pdfs",

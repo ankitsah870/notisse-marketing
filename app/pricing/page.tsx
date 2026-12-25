@@ -39,6 +39,7 @@ const plans = [
       "Live website & web app reviews",
       "Pins on images and PDFs",
       "Guest links, no sign-up",
+      "Android app feedback",
       "Review Board",
     ],
     soon: [],
@@ -60,7 +61,7 @@ const plans = [
       "Unlimited active projects, just you",
       "Unlimited client guests",
       "Everything in Free",
-      "Mobile app feedback",
+      "Android app feedback",
       "Internal notes your client can’t see",
       "Activity history",
       "7-day full refund & setup call (forever)",
@@ -112,7 +113,7 @@ const rows = [
   ["Team members", "Just you", "Just you", "Up to 5", ""],
   ["Client guests", "Unlimited", "Unlimited", "Unlimited", "Works today"],
   ["Live websites & web apps", true, true, true, "Works today"],
-  ["Mobile app feedback", true, true, true, "Works today"],
+  ["Android app feedback", true, true, true, "Works today"],
   ["Image and PDF uploads", true, true, true, "Works today"],
   ["Pinned comments, one thread per pin", true, true, true, "Works today"],
   ["Review Board", true, true, true, "Works today"],
@@ -122,8 +123,8 @@ const rows = [
 ] as const;
 
 const steps = [
-  { title: "Add your work", body: "Create a project for a live website, web app, mobile app, image or PDF." },
-  { title: "Share for review", body: "Invite your client with zero sign-up—we include the full review setup when you onboard." },
+  { title: "Add your work", body: "Create a project for a live website, web app, Android app, image or PDF." },
+  { title: "Share for review", body: "Invite your client with zero sign-up." },
   { title: "Move it to Done", body: "Track each comment on the Review Board until it’s signed off." },
 ];
 
@@ -141,11 +142,11 @@ const faqs: FaqItem[] = [
     q: "Is there a lifetime deal?",
     a: `Yes. ${offer.name} is ${inr(offer.inr)} ($${offer.price}) once, ${offer.spots} seats, with a ${offer.setup}. Studio forever is ${inr(offer.studioInr)} ($${offer.studioPrice}) once for up to ${offer.studio.members} people, ${offer.studioSpots} seats, with a ${offer.studioSetup}.`,
   },
-  { q: "How do I pay?", a: "Send a request through our Contact form and we reply with the UPI details. Outside India, ask in your note and we’ll arrange it." },
-  { q: "How are live reviews set up once I write in?", a: "When you ask for access or claim a seat, we send your workspace invite and everything needed to start: a lightweight browser review tool for live websites and web apps (sent directly until our Chrome Web Store listing is live), our Android in-app kit for mobile builds, and instant guest links for images and PDFs." },
+  { q: "How do I pay?", a: "Send a request through our Contact form and we reply with the UPI or bank-transfer details. Outside India, ask in your note and we’ll arrange it." },
+  { q: "How do I get started?", a: `Ask for free access or claim a lifetime seat and we send your workspace invite. Lifetime seats include a ${offer.setup} (Studio: ${offer.studioSetup}).` },
   { q: "Can I get a refund?", a: `Yes. ${offer.name} and Studio forever seats have a 7-day full refund.` },
   { q: "Can I switch plans later?", a: "Yes. Ask for free access today and move to Solo or Studio when monthly plans open." },
-  { q: "Do my clients need an account?", a: "No. Clients never create an account or pay—they review images and PDFs via a guest link, and live websites using the review setup we include." },
+  { q: "Do my clients need an account?", a: "No. Clients never create an account or pay. They open your link and comment." },
 ];
 
 /** A two-way switch made of radios, so the prices change with CSS alone. */
@@ -443,7 +444,7 @@ export default function PricingPage() {
           <div className="mt-6">
             <Reveal>
               <Display id="chat-title" lead="Screenshots in chat" rest="get lost." stack className="[text-box:trim-start_cap_alphabetic]" />
-              <p className="mt-6 max-w-sm text-[1.0625rem] text-ink-soft">WhatsApp is great for talking. Margin keeps track of what still needs fixing.</p>
+              <p className="mt-6 max-w-sm text-[1.0625rem] text-ink-soft">WhatsApp is great for talking. Notisse keeps track of what still needs fixing.</p>
             </Reveal>
           </div>
           <div className="mt-12 lg:mt-6">

@@ -24,7 +24,7 @@ export function V2Nav() {
       >
         Skip to content
       </a>
-      <Link href="/" aria-label="Margin home">
+      <Link href="/" aria-label="Notisse home">
         <Wordmark />
       </Link>
 

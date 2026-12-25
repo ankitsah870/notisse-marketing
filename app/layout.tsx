@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Instrument_Serif } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
 import { V2Footer } from "@/components/v2/Footer";
 import { V2Nav } from "@/components/v2/Nav";
 import { siteUrl } from "@/lib/site";
@@ -23,11 +22,11 @@ const serif = Instrument_Serif({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Margin: website feedback tool for client reviews",
-    template: "%s | Margin",
+    default: "Notisse: website feedback tool for client reviews",
+    template: "%s | Notisse",
   },
   description:
-    "Pay for your projects, not your clients. Pin client feedback onto live websites, web apps, mobile apps, images and PDFs.",
+    "Collect clear client feedback on websites, Android apps, images and PDFs in one place. Clients need no account. Free to start.",
 };
 
 export const viewport: Viewport = {
@@ -55,7 +54,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="main">{children}</main>
           <V2Footer />
         </div>
-        <Analytics />
       </body>
     </html>
   );

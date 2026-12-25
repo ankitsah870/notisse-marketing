@@ -6,9 +6,9 @@ export const dynamic = "force-static";
 
 /** A short plain-text product summary for AI search tools. */
 export function GET() {
-  return new Response(`# Margin
+  return new Response(`# Notisse
 
-${tagline} Margin is a visual feedback tool: pin comments on live websites, web apps, mobile apps, images and PDFs, keep internal notes private and track every fix to done—with unlimited client guests and no client account needed.
+${tagline} Notisse collects clear client feedback on websites, web apps, Android apps, images and PDFs in one place. Clients comment without an account. Internal notes stay private and every fix is tracked to done.
 
 ## Pricing
 - Free: 1 active project, unlimited client guests, no card.
@@ -16,8 +16,8 @@ ${tagline} Margin is a visual feedback tool: pin comments on live websites, web 
 - Studio forever: ₹${offer.studioInr} / $${offer.studioPrice} once, up to ${offer.studio.members} people, ${offer.studioSpots} seats.
 - Monthly Solo (₹${offer.solo.inr} / $${offer.solo.usd}) and Studio (₹${offer.studio.inr} / $${offer.studio.usd}) open at launch.
 
-## How reviews are set up
-- Ask for access or claim a seat to receive your workspace invite plus the live-site browser tool (sent directly until our Chrome Web Store listing is live) and Android in-app kit; images and PDFs work straight in the browser via guest links.
+## Getting started
+- Ask for free access or claim a lifetime seat on the contact page and we set it up with you.
 
 ## Pages
 - ${siteUrl}/product

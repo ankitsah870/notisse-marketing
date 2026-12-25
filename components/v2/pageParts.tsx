@@ -46,7 +46,7 @@ export function Icon({ name }: { name: keyof typeof icons }) {
   );
 }
 
-/** Realistic client-project live review preview: browser viewport left, Margin comment thread rail right. */
+/** Realistic client-project live review preview: browser viewport left, Notisse comment thread rail right. */
 export function Preview({ caption }: { caption: string }) {
   const shot = photos["design-teams"];
   return (
@@ -56,7 +56,7 @@ export function Preview({ caption }: { caption: string }) {
           aria-hidden
           className="relative mx-auto max-w-5xl overflow-hidden rounded-2xl bg-white text-left shadow-[0_36px_90px_-30px_rgba(8,13,53,0.72)] ring-1 ring-white/25"
         >
-          {/* Browser chrome with staging address and active Margin review status */}
+          {/* Browser chrome with staging address and active Notisse review status */}
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rule bg-[#f7f7f9] px-4 py-3 sm:gap-3 sm:px-5">
             <div className="flex items-center gap-3">
               <span className="hidden items-center gap-1.5 sm:flex">
@@ -81,7 +81,7 @@ export function Preview({ caption }: { caption: string }) {
             </p>
           </div>
 
-          {/* Client site viewport + docked Margin review drawer */}
+          {/* Client site viewport + docked Notisse review drawer */}
           <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)]">
             {/* Left: client website under review */}
             <div className="relative flex min-w-0 flex-col justify-between bg-white p-4 sm:p-8">
@@ -151,7 +151,7 @@ export function Preview({ caption }: { caption: string }) {
                 </div>
               </div>
 
-              {/* Subtle floating Margin review bar */}
+              {/* Subtle floating Notisse review bar */}
               <div className="mt-5 hidden items-center justify-between gap-3 rounded-full bg-ink px-4 py-2 text-[0.75rem] text-white/90 shadow-lg sm:flex">
                 <span className="flex items-center gap-2">
                   <span className="size-1.5 rounded-full bg-[#4ade80]" />
@@ -161,7 +161,7 @@ export function Preview({ caption }: { caption: string }) {
               </div>
             </div>
 
-            {/* Right: docked Margin comment drawer */}
+            {/* Right: docked Notisse comment drawer */}
             <aside className="flex min-w-0 flex-col justify-between border-t border-rule bg-[#fafafa] p-4 sm:p-5 lg:border-l lg:border-t-0">
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rule pb-3">
@@ -183,7 +183,7 @@ export function Preview({ caption }: { caption: string }) {
                   <p className="mt-2.5 text-[0.8125rem] leading-snug text-ink">
                     Tighten headline spacing so the studio image sits higher above the fold.
                   </p>
-                  <div className="mt-3 rounded-lg border-l-2 border-note bg-note-soft px-2.5 py-2">
+                  <div className="mt-3 rounded-lg border border-note/30 bg-note-soft px-2.5 py-2">
                     <p className="flex items-center gap-1.5 text-[0.6875rem] font-medium text-ink">
                       <LockIcon size={11} />
                       Internal note · Ankit

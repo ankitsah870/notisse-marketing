@@ -37,7 +37,7 @@ const topics: { value: Topic; label: string; placeholder: string }[] = [
   {
     value: "general",
     label: "General question",
-    placeholder: "Ask anything about Margin, live site reviews, pricing, or demos.",
+    placeholder: "Ask anything about Notisse, live site reviews, pricing, or demos.",
   },
 ];
 
@@ -145,7 +145,7 @@ export function ContactForm() {
       }
       setState({ kind: "done", email });
     } catch {
-      const subject = `[Margin] ${currentTopic.label} — ${name}`;
+      const subject = `[Notisse] ${currentTopic.label} — ${name}`;
       setState({
         kind: "error",
         message: "Couldn't reach the server right now. Check your internet connection or use the email option below.",

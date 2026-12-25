@@ -111,7 +111,7 @@ export const GripIcon = (p: IconProps) => (
   </svg>
 );
 
-/* Margin's pin shape as an outline, to match the other line icons. */
+/* Notisse's pin shape as an outline, to match the other line icons. */
 export const PinIcon = (p: IconProps) => (
   <svg {...base(p)}>
     <path d="M2.5 13.5V8A5.5 5.5 0 1 1 8 13.5Z" />

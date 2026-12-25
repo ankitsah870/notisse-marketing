@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Margin: pay for your projects, not your clients";
+export const alt = "Notisse: pay for your projects, not your clients";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -33,7 +33,7 @@ export default function OpenGraphImage() {
     (
       <div style={{ width: "100%", height: "100%", display: "flex", background: "#f4f5f7", color: "#1a1d2e" }}>
         <div style={{ flex: 1, display: "flex", flexDirection: "column", padding: "72px 64px", position: "relative" }}>
-          <div style={{ fontSize: 40, fontWeight: 800, letterSpacing: -1.5 }}>margin</div>
+          <div style={{ fontSize: 40, fontWeight: 800, letterSpacing: -1.5 }}>notisse</div>
           <div
             style={{
               marginTop: 90,
@@ -64,7 +64,7 @@ export default function OpenGraphImage() {
         >
           <div style={{ display: "flex" }}>Websites</div>
           <div style={{ display: "flex" }}>Web apps</div>
-          <div style={{ display: "flex" }}>Mobile apps</div>
+          <div style={{ display: "flex" }}>Android apps</div>
           <div style={{ display: "flex" }}>Images</div>
           <div style={{ display: "flex" }}>PDFs</div>
         </div>

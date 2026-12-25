@@ -13,7 +13,7 @@ const columns = [
   },
   { title: "Use cases", links: audiences.map((a) => ({ href: `/use-cases#${a.slug}`, label: a.name })) },
   {
-    title: "Margin",
+    title: "Notisse",
     links: [
       { href: "/pricing", label: "Pricing" },
       { href: "/privacy", label: "Privacy" },
@@ -28,7 +28,7 @@ export function V2Footer() {
     <footer className="mx-auto max-w-[90rem] px-6 pb-8 pt-20 sm:px-10 lg:px-16">
       <div className="grid gap-10 border-t border-rule pt-10 sm:grid-cols-[1.2fr_1fr_1fr_1fr]">
         <p className="max-w-xs text-[0.9375rem] text-ink-soft">
-          Pay for your projects, not your clients. Margin is a visual feedback tool for live websites, web apps, mobile apps, images and PDFs.
+          Pay for your projects, not your clients. Clear client feedback on websites, Android apps, images and PDFs, in one place.
         </p>
         {columns.map((c) => (
           <nav key={c.title} aria-label={`${c.title} links`}>
@@ -47,10 +47,10 @@ export function V2Footer() {
       </div>
       {/* The wordmark set as type, running the full width of the page. */}
       <p aria-hidden className="mt-20 select-none font-display text-[clamp(6rem,24vw,22rem)] leading-[0.95] tracking-[-0.04em] text-ink">
-        margin<span className="text-electric">.</span>
+        notisse<span className="text-electric">.</span>
       </p>
       <p className="mt-8 text-sm text-ink-faint sm:mt-12">
-        © 2026 Margin · Operated by Ankit Sah, India ·{" "}
+        © 2026 Notisse · Operated by Ankit Sah, India ·{" "}
         <Link href={contactPath} className="underline decoration-ink/20 underline-offset-4 transition-colors hover:text-ink">
           {bookingEmail}
         </Link>
