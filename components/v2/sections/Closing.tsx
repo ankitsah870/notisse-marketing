@@ -96,7 +96,7 @@ export function Trust() {
 
 const startSteps = [
   { title: "Create a project", body: "Add the live website, web app, Android app, image or PDF you want reviewed." },
-  { title: "Ask for access or claim a seat", body: "Write in once and we set up your workspace with everything needed for your team and clients." },
+  { title: "Start free or claim a seat", body: "Create your account in a minute, no card needed, then invite your team and clients." },
   { title: "Collect and close feedback", body: "Clients pin what needs changing with no account required, and you move each note to Done." },
 ];
 
@@ -159,7 +159,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "Can I review images and PDFs?",
-    a: "Yes. Upload an image and reviewers pin comments to the exact area they mean. In PDFs, comments point to specific areas on specific pages, with no sign-up needed.",
+    a: "Yes. Upload an image and reviewers pin comments to the exact area they mean. In PDFs, comments point to specific areas on specific pages, with no account needed.",
     link: { href: "/product#images", label: "Image and PDF reviews" },
   },
   {
@@ -178,7 +178,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: "How do I get started with Notisse?",
-    a: `Ask for free access (one project and unlimited client guests, no card needed) or claim a founding lifetime seat for ₹${offer.inr.toLocaleString("en-IN")} ($${offer.price}). Write in once and we’ll send your login and onboarding setup.`,
+    a: `Create a free account (one active project and unlimited client guests, no card needed) or claim a founding lifetime seat for ₹${offer.inr.toLocaleString("en-IN")} ($${offer.price}) through the contact page.`,
     link: { href: "/pricing", label: "See pricing" },
   },
 ];

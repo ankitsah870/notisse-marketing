@@ -13,7 +13,7 @@ export const workflow: WorkflowStep[] = [
   },
   {
     title: "Share the review",
-    body: "Invite reviewers with zero client sign-up—on live pages, app builds or design files.",
+    body: "Invite reviewers with a link and no client account—on live pages, app builds or design files.",
     state: "review",
   },
   {

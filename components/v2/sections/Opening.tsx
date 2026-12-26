@@ -182,7 +182,7 @@ const types: { slug: string; name: string; body: string }[] = [
   {
     slug: "images",
     name: "Images",
-    body: "Share mockups and comps and let clients pin comments right on the pixel, with no sign-up needed.",
+    body: "Share mockups and comps and let clients pin comments right on the pixel, with no account needed.",
   },
   {
     slug: "pdfs",

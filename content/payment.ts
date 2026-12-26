@@ -10,7 +10,10 @@ export function bookingUrl(subject: string, lines: string[]) {
   return `mailto:${bookingEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 }
 
-export const askAccessPath = "/contact?topic=access";
+/** The Notisse app. Free accounts are created there; paid seats still go through /contact. */
+export const appUrl = "https://app.notisse.in";
+export const signupUrl = `${appUrl}/login?mode=signup`;
+export const loginUrl = `${appUrl}/login`;
 export const claimLifetimePath = "/contact?topic=lifetime";
 export const claimStudioPath = "/contact?topic=studio";
 export const contactPath = "/contact";

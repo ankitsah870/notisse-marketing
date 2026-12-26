@@ -38,6 +38,6 @@ export const offer = {
     },
   ],
   refund: "7-day full refund.",
-  riskReversal: "Or ask for free access with one active project.",
+  riskReversal: "Or start free with one active project.",
   shortTerms: "Founding lifetime: pay once. 50 seats.",
 } as const;

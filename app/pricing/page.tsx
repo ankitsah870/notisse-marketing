@@ -9,7 +9,7 @@ import { Abstract, Band, Display, Label, SecondaryLink, type } from "@/component
 import { Head, Icon, Preview } from "@/components/v2/pageParts";
 import { brand } from "@/content/brand";
 import { offer } from "@/content/offer";
-import { askAccessPath, claimLifetimePath, claimStudioPath, contactPath } from "@/content/payment";
+import { claimLifetimePath, signupUrl, claimStudioPath, contactPath } from "@/content/payment";
 import { jsonLd } from "@/lib/jsonLd";
 import { pageMeta, siteUrl } from "@/lib/site";
 import { photos } from "@/content/photos";
@@ -26,8 +26,8 @@ const plans = [
     text: "No more “which button?” on your first client project.",
     inr: 0,
     usd: 0,
-    cta: "Ask for access",
-    href: askAccessPath,
+    cta: "Start free",
+    href: signupUrl,
     lifetimeInr: null,
     lifetimeUsd: null,
     subCta: null,
@@ -38,7 +38,7 @@ const plans = [
       "Unlimited client guests",
       "Live website & web app reviews",
       "Pins on images and PDFs",
-      "Guest links, no sign-up",
+      "Guest links, no account needed",
       "Android app feedback",
       "Review Board",
     ],
@@ -124,7 +124,7 @@ const rows = [
 
 const steps = [
   { title: "Add your work", body: "Create a project for a live website, web app, Android app, image or PDF." },
-  { title: "Share for review", body: "Invite your client with zero sign-up." },
+  { title: "Share for review", body: "Invite your client with a link. No account needed." },
   { title: "Move it to Done", body: "Track each comment on the Review Board until it’s signed off." },
 ];
 
@@ -143,9 +143,9 @@ const faqs: FaqItem[] = [
     a: `Yes. ${offer.name} is ${inr(offer.inr)} ($${offer.price}) once, ${offer.spots} seats, with a ${offer.setup}. Studio forever is ${inr(offer.studioInr)} ($${offer.studioPrice}) once for up to ${offer.studio.members} people, ${offer.studioSpots} seats, with a ${offer.studioSetup}.`,
   },
   { q: "How do I pay?", a: "Send a request through our Contact form and we reply with the UPI or bank-transfer details. Outside India, ask in your note and we’ll arrange it." },
-  { q: "How do I get started?", a: `Ask for free access or claim a lifetime seat and we send your workspace invite. Lifetime seats include a ${offer.setup} (Studio: ${offer.studioSetup}).` },
+  { q: "How do I get started?", a: `Create your free account (no card needed, 1 active project) or claim a lifetime seat. Lifetime seats include a ${offer.setup} (Studio: ${offer.studioSetup}).` },
   { q: "Can I get a refund?", a: `Yes. ${offer.name} and Studio forever seats have a 7-day full refund.` },
-  { q: "Can I switch plans later?", a: "Yes. Ask for free access today and move to Solo or Studio when monthly plans open." },
+  { q: "Can I switch plans later?", a: "Yes. Start free today and move to Solo or Studio when monthly plans open." },
   { q: "Do my clients need an account?", a: "No. Clients never create an account or pay. They open your link and comment." },
 ];
 
@@ -206,7 +206,7 @@ export default function PricingPage() {
                 <ArrowUpRightIcon size={16} />
               </span>
             </Link>
-            <SecondaryLink href={askAccessPath}>Ask for access</SecondaryLink>
+            <SecondaryLink href={signupUrl}>Start free</SecondaryLink>
           </div>
         </div>
         <Preview caption="Client review on a live studio staging site — pins stay anchored and track to Done." />

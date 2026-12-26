@@ -16,14 +16,9 @@ declare global {
   }
 }
 
-type Topic = "access" | "lifetime" | "studio" | "general";
+type Topic = "lifetime" | "studio" | "general";
 
 const topics: { value: Topic; label: string; placeholder: string }[] = [
-  {
-    value: "access",
-    label: "Free access",
-    placeholder: "Share what you want to review first (a live website, app, or design files) and we’ll send your workspace invite.",
-  },
   {
     value: "lifetime",
     label: "Founding lifetime",
@@ -41,6 +36,11 @@ const topics: { value: Topic; label: string; placeholder: string }[] = [
   },
 ];
 
+/** Old /contact?topic=access links still work: they land on the general question. */
+function parseTopic(raw: string | null): Topic {
+  return raw === "lifetime" || raw === "studio" ? raw : "general";
+}
+
 type ErrorField = "name" | "email" | "message";
 
 type State =
@@ -52,10 +52,7 @@ type State =
 export function ContactForm() {
   const searchParams = useSearchParams();
   const rawTopic = searchParams.get("topic");
-  const initialTopic: Topic =
-    rawTopic === "access" || rawTopic === "lifetime" || rawTopic === "studio" || rawTopic === "general"
-      ? rawTopic
-      : "access";
+  const initialTopic = parseTopic(rawTopic);
 
   const id = useId();
   const nameRef = useRef<HTMLInputElement>(null);
@@ -68,10 +65,7 @@ export function ContactForm() {
   const [copiedEmail, setCopiedEmail] = useState(false);
 
   useEffect(() => {
-    const param = searchParams.get("topic");
-    if (param === "access" || param === "lifetime" || param === "studio" || param === "general") {
-      setTopic(param);
-    }
+    setTopic(parseTopic(searchParams.get("topic")));
   }, [searchParams]);
 
   useEffect(() => {

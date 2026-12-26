@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Wordmark } from "../brand/Wordmark";
-import { askAccessPath } from "@/content/payment";
+import { loginUrl, signupUrl } from "@/content/payment";
 import { MenuIcon } from "../icons";
 
 /** Sections of the v2 home; plain anchors, so they work without JavaScript and crawlers can follow them. */
@@ -41,8 +41,11 @@ export function V2Nav() {
       </nav>
 
       <div className="flex items-center gap-4">
-        <Link href={askAccessPath} className={cta}>
-          Ask for access
+        <Link href={loginUrl} className="hidden text-[0.9375rem] text-ink-soft transition-colors hover:text-ink sm:block">
+          Sign in
+        </Link>
+        <Link href={signupUrl} className={cta}>
+          Start free
         </Link>
         {/* Phones: a native disclosure menu, keyboard accessible with no script. */}
         <details className="group relative md:hidden">
@@ -59,6 +62,9 @@ export function V2Nav() {
                 {l.label}
               </Link>
             ))}
+            <Link href={loginUrl} className="flex h-12 items-center rounded-xl px-4 text-[0.9375rem] text-ink hover:bg-card">
+              Sign in
+            </Link>
           </nav>
         </details>
       </div>

@@ -17,7 +17,7 @@ ${tagline} Notisse collects clear client feedback on websites, web apps, Android
 - Monthly Solo (₹${offer.solo.inr} / $${offer.solo.usd}) and Studio (₹${offer.studio.inr} / $${offer.studio.usd}) open at launch.
 
 ## Getting started
-- Ask for free access or claim a lifetime seat on the contact page and we set it up with you.
+- Create a free account at https://app.notisse.in/login?mode=signup (no card needed, 1 active project), or claim a lifetime seat on the contact page.
 
 ## Pages
 - ${siteUrl}/product
