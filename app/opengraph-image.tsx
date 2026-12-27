@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import path from "node:path";
 import { ImageResponse } from "next/og";
 
 export const alt = "Notisse: pay for your projects, not your clients";
@@ -28,12 +30,14 @@ function Pin({ n, bg, fg, x, y }: { n: number; bg: string; fg: string; x: number
   );
 }
 
-export default function OpenGraphImage() {
+export default async function OpenGraphImage() {
+  const logo = await readFile(path.join(process.cwd(), "public/brand/notisse-logo.svg"));
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", background: "#f4f5f7", color: "#1a1d2e" }}>
         <div style={{ flex: 1, display: "flex", flexDirection: "column", padding: "72px 64px", position: "relative" }}>
-          <div style={{ fontSize: 40, fontWeight: 800, letterSpacing: -1.5 }}>notisse</div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`data:image/svg+xml;base64,${logo.toString("base64")}`} width={145} height={40} alt="" />
           <div
             style={{
               marginTop: 90,

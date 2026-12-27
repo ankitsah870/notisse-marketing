@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Wordmark } from "../brand/Wordmark";
 import { audiences } from "@/content/audiences";
 import { bookingEmail, contactPath } from "@/content/payment";
 import { reviewTypes } from "@/content/reviewTypes";
@@ -47,10 +48,8 @@ export function V2Footer() {
           </nav>
         ))}
       </div>
-      {/* The wordmark set as type, running the full width of the page. */}
-      <p aria-hidden className="mt-20 select-none font-display text-[clamp(6rem,24vw,22rem)] leading-[0.95] tracking-[-0.04em] text-ink">
-        notisse<span className="text-electric">.</span>
-      </p>
+      {/* The logo, running the full width of the page. */}
+      <Wordmark width={1199} className="mt-20 h-auto w-full select-none" />
       <p className="mt-8 text-sm text-ink-faint sm:mt-12">
         © 2026 Notisse · Operated by Ankit Sah, India ·{" "}
         <Link href={contactPath} className="underline decoration-ink/20 underline-offset-4 transition-colors hover:text-ink">
