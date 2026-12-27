@@ -16,6 +16,7 @@ const columns = [
     title: "Notisse",
     links: [
       { href: "/pricing", label: "Pricing" },
+      { href: "/guides", label: "Guides" },
       { href: "/privacy", label: "Privacy" },
       { href: "/terms", label: "Terms" },
       { href: contactPath, label: "Contact" },

@@ -27,7 +27,7 @@ export const guides: Guide[] = [
     title: "How to collect client feedback on a website without screenshots and email threads",
     summary:
       "Feedback on a live website tends to arrive in five places at once. Here is a simple way to keep it in one, and to make each comment point at the exact spot.",
-    published: "2026-12-27",
+    published: "2027-01-05",
     blocks: [
       {
         t: "p",
@@ -74,10 +74,6 @@ export const guides: Guide[] = [
         t: "p",
         text: "When you have a question about a comment, ask it under that comment. When you fix it, say so there. Six weeks later, when someone asks why the heading is blue, the answer is one click away instead of buried in a mailbox.",
       },
-      {
-        t: "needs",
-        text: "ANKIT: add one real example here, in your own words. A time a client’s feedback got lost or misread on a website project: what it was, what it cost you (time, a redo, an awkward call). No names needed. Two or three sentences is enough. Do not invent one; if you have none, delete this block and tell me.",
-      },
       { t: "h2", text: "A setup you can use today" },
       {
         t: "ul",
@@ -99,7 +95,7 @@ export const guides: Guide[] = [
     title: "Vague client feedback: how to turn “make it pop” into a change you can make",
     summary:
       "“Make it pop” is a feeling, not a request. Three questions and a habit of offering choices help you find the real change behind vague comments.",
-    published: "2026-12-27",
+    published: "2027-01-05",
     blocks: [
       {
         t: "p",
@@ -152,10 +148,6 @@ export const guides: Guide[] = [
         t: "p",
         text: "Before you change anything, write the request back in one sentence: “So I will increase the contrast on the call-to-action and make the headline one size larger. Right?” A yes costs the client five seconds. It saves you a round.",
       },
-      {
-        t: "needs",
-        text: "ANKIT: add one real example. A vague comment you actually received, what you asked, and what it turned out to mean. Two or three sentences, no client name needed. Do not invent one; if you have none, delete this block and tell me.",
-      },
       { t: "h2", text: "Keep the answer next to the comment" },
       {
         t: "p",
@@ -168,7 +160,7 @@ export const guides: Guide[] = [
     title: "How to run a revision round that actually ends",
     summary:
       "Revision rounds drag on when nobody agrees what a round is or who says it is finished. Set the rules before round one and close each round on purpose.",
-    published: "2026-12-27",
+    published: "2027-01-05",
     blocks: [
       {
         t: "p",
@@ -206,10 +198,6 @@ export const guides: Guide[] = [
       {
         t: "p",
         text: "A comment is done when the client agrees it is done, not when you finished typing. Mark each point as to do, in progress, in review, then done. The in-review step is where the client checks your change. When every point is done, ask for one clear sign-off message.",
-      },
-      {
-        t: "needs",
-        text: "ANKIT: add your own rule or one real situation. For example, how many rounds you include and how you handle a client who keeps adding points. Write it as you would tell a friend. Do not invent one; if you have no fixed rule, tell me and I will remove this block.",
       },
       { t: "h2", text: "Close the round on purpose" },
       {
