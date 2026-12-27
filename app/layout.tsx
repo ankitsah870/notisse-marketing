@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Instrument_Serif } from "next/font/google";
+import { Analytics } from "@/components/Analytics";
 import { V2Footer } from "@/components/v2/Footer";
 import { V2Nav } from "@/components/v2/Nav";
 import { siteUrl } from "@/lib/site";
@@ -54,6 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="main">{children}</main>
           <V2Footer />
         </div>
+        <Analytics />
       </body>
     </html>
   );

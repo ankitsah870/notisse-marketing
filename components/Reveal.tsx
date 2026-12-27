@@ -13,20 +13,33 @@ export function Reveal({ children, inset = "6%" }: { children: ReactNode; inset?
   useEffect(() => {
     const el = ref.current;
     if (!el || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    if (el.getBoundingClientRect().top < innerHeight * 0.9) return;
+    // An observer reports the box without a layout read, so many Reveals on one page never force reflow.
+    let reveal: IntersectionObserver | undefined;
+    const probe = new IntersectionObserver(
+      ([first]) => {
+        probe.disconnect();
+        const { top } = first.boundingClientRect;
+        if (first.isIntersecting || top < (first.rootBounds?.height ?? 0) * 0.9) return;
 
-    el.classList.add("reveal-armed");
-    const io = new IntersectionObserver(
-      ([entry]) => {
-        if (!entry.isIntersecting) return;
-        el.classList.add("reveal-in");
-        io.disconnect();
+        el.classList.add("reveal-armed");
+        reveal = new IntersectionObserver(
+          ([entry]) => {
+            if (!entry.isIntersecting) return;
+            el.classList.add("reveal-in");
+            reveal?.disconnect();
+          },
+          // inset: how far up from the bottom edge the content must rise before it reveals (a list lower in a tall section waits for more).
+          { rootMargin: `0px 0px -${inset} 0px` },
+        );
+        reveal.observe(el);
       },
-      // inset: how far up from the bottom edge the content must rise before it reveals (a list lower in a tall section waits for more).
-      { rootMargin: `0px 0px -${inset} 0px` },
+      { rootMargin: "0px 0px -10% 0px" },
     );
-    io.observe(el);
-    return () => io.disconnect();
+    probe.observe(el);
+    return () => {
+      probe.disconnect();
+      reveal?.disconnect();
+    };
   }, [inset]);
 
   return <div ref={ref}>{children}</div>;

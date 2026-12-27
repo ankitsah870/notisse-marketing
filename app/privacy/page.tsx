@@ -37,12 +37,12 @@ export default function PrivacyPage() {
       <h2>Cookies &amp; local storage</h2>
       <p>
         The Notisse app uses strictly necessary session cookies from Supabase so signed-in owners stay logged in. This
-        marketing website does not set advertising or tracking cookies, and uses no session-replay tools. Your browser
+        marketing website does not set advertising or tracking cookies, and uses no session-replay tools. We count page views and clicks on our main buttons with Umami, a privacy-friendly analytics service that sets no cookies and stores no personal data; it respects your browser’s Do Not Track setting. Your browser
         may remember non-personal display choices (such as your selected tab in interactive demos) while you browse.
       </p>
       <h2>Third-party services</h2>
       <p>
-        Fonts are self-hosted on our own domain—no third-party font requests are sent to Google. We use Cloudflare Turnstile to block automated form spam when enabled, and
+        Fonts are self-hosted on our own domain—no third-party font requests are sent to Google. We use Cloudflare Turnstile to block automated form spam when enabled, Umami Cloud for the visit counts above, and
         Unsplash for editorial photography and artwork shown on this site (by {unsplashCredits}).
       </p>
       <h2>Age requirement</h2>

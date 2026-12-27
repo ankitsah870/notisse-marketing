@@ -10,7 +10,7 @@ import { pageMeta } from "@/lib/site";
 export const metadata: Metadata = pageMeta(
   "/contact",
   "Contact Notisse: claim a seat or ask a question",
-  "Write once to request free workspace access, claim a Founding lifetime seat, or ask a question about Notisse.",
+  "Claim a Founding lifetime seat, ask about the Studio plan, or send a question about Notisse. One message, one reply.",
 );
 
 export default function ContactPage() {

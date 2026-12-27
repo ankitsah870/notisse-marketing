@@ -41,6 +41,7 @@ export default function V2UseCases() {
                   photo={shots[a.slug]}
                   sizes="(min-width: 1024px) 16rem, (min-width: 768px) 14rem, 100vw"
                   className="aspect-[4/3] !rounded-2xl"
+                  priority={i === 0}
                 />
                 <div>
                   <span className="tnum text-sm text-ink-faint">{String(i + 1).padStart(2, "0")}.</span>
