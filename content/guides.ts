@@ -9,7 +9,9 @@ export type Block =
   | { t: "h2"; text: string }
   | { t: "p"; text: string }
   | { t: "ul"; items: string[] }
-  | { t: "needs"; text: string };
+  | { t: "needs"; text: string }
+  /** A question a reader would search and a 40–60 word answer. Every fact about Notisse links to the page that states it. */
+  | { t: "qa"; q: string; a: string; source?: { label: string; href: string } };
 
 export type Guide = {
   slug: string;
@@ -88,6 +90,23 @@ export const guides: Guide[] = [
         t: "p",
         text: "You can run this with a shared document and discipline. A tool such as Notisse does the same job with pins placed on the page itself, so each comment already knows where it belongs and clients need no account.",
       },
+      { t: "h2", text: "Common questions" },
+      {
+        t: "qa",
+        q: "How do I collect website feedback from clients without email?",
+        a: "Send the staging link with one rule: all comments go in one place. Use a tool where the client clicks the spot on the page and types, so each comment arrives with its page and position. If a client emails anyway, copy the point into that one place yourself and reply with where it went.",
+      },
+      {
+        t: "qa",
+        q: "Do clients need an account to give feedback on a website?",
+        a: "Not with Notisse. A client reviewing a live website installs our Chrome browser extension once, then clicks the spot and writes the comment. For images and PDFs there is nothing to install: they open the link, type a name and start. Other tools differ, so check before you send a link.",
+        source: {"label":"Notisse privacy page: what the extension collects","href":"/privacy"},
+      },
+      {
+        t: "qa",
+        q: "What should a useful website comment include?",
+        a: "Three things: where it is (the page and the exact element), what the client sees or wants changed in their own words, and the device and browser if it only breaks in one. A comment pinned to the element on the page carries the first and third itself, so the client only writes the second.",
+      },
     ],
   },
   {
@@ -153,6 +172,23 @@ export const guides: Guide[] = [
         t: "p",
         text: "Once you know what the comment meant, record it where the comment lives. Next month, when the same client says “it feels flat” about another page, you and they can look back and see what “flat” meant last time. Over a few projects you learn each client’s vocabulary, and the vague comments get rarer.",
       },
+      { t: "h2", text: "Common questions" },
+      {
+        t: "qa",
+        q: "What do I say when a client says “make it pop”?",
+        a: "Treat it as a feeling, not a request. Ask what they expected to see, where exactly it bothers them, and whether they have seen something that feels right. One reference usually shows whether “pop” means colour, size, contrast or space. Then offer two concrete options and let them pick one.",
+      },
+      {
+        t: "qa",
+        q: "How do I get a client to explain vague feedback without annoying them?",
+        a: "Skip “what do you mean?”, which puts the work on them. Offer a choice instead: “I can do this with a stronger button colour or a larger headline. Which is closer?” People pick far more easily than they describe. Then say the change back in one sentence before you start.",
+      },
+      {
+        t: "qa",
+        q: "How do I stop the same vague comment coming back on the next project?",
+        a: "Record what the comment turned out to mean, next to the comment itself. When the same client later says “it feels flat”, you can look back and see what “flat” meant last time. In Notisse, replies stay in a thread on the comment, on the work.",
+        source: {"label":"How threads work in Notisse","href":"/use-cases"},
+      },
     ],
   },
   {
@@ -203,6 +239,23 @@ export const guides: Guide[] = [
       {
         t: "p",
         text: "End each round with a short note: what changed, what is still open, and what you need from the client next. Projects fade when rounds end in silence. A closing note gives the next round a clear start and the project a clear end.",
+      },
+      { t: "h2", text: "Common questions" },
+      {
+        t: "qa",
+        q: "How many revision rounds should I include in a project?",
+        a: "There is no standard number. Choose one that fits the work, write it into your proposal, and say what happens after: an extra round costs extra, or extra rounds are billed by the hour. The exact rule is your business decision. What matters is that the client hears it at the start, not at round three.",
+      },
+      {
+        t: "qa",
+        q: "How do I stop a client sending endless small revision requests?",
+        a: "Define a round before it starts: one list of feedback from their side, sent once. Ask them to name one person who collects everyone’s comments, so contradictions get settled before they reach you. Then sort the list into fix, question and new request, and send it back before you start.",
+      },
+      {
+        t: "qa",
+        q: "How do I know when a revision round is finished?",
+        a: "A round is finished when the client agrees every point is done, not when you stop typing. Give each comment a status: to do, in progress, in review, done. The in-review step lets the client check your change. Then ask for one clear sign-off message. Notisse has a Review Board with these four statuses.",
+        source: {"label":"Notisse Review Board","href":"/pricing"},
       },
     ],
   },

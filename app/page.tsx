@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Closing } from "@/components/v2/Closing";
 import { Faq, GetStarted, Trust, WhoItsFor } from "@/components/v2/sections/Closing";
+import { DemoVideo } from "@/components/v2/sections/DemoVideo";
 import { Collaboration, HowItWorks, ReviewBoardDemo } from "@/components/v2/sections/Middle";
 import { Features, Hero, ReviewTypes, WhyMargin } from "@/components/v2/sections/Opening";
 import { jsonLd } from "@/lib/jsonLd";
@@ -26,6 +27,7 @@ export default function V2Home() {
       <ReviewTypes />
       <Features />
       <HowItWorks />
+      <DemoVideo />
       <Collaboration />
       <ReviewBoardDemo />
       <WhoItsFor />

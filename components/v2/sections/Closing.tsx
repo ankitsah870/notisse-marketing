@@ -167,6 +167,11 @@ export const faqs: FaqItem[] = [
     a: "No. Clients never pay or create an account. They open your link and comment.",
   },
   {
+    q: "Do my clients need to install anything?",
+    a: "To review a live website or web app, your client installs the Notisse browser extension for Chrome once. Images and PDFs need nothing installed: they open your link, type a name and start.",
+    link: { href: "/product#websites", label: "Website reviews" },
+  },
+  {
     q: "Can clients see internal notes?",
     a: "Internal notes are for your team only. Clients see the comments you share with them.",
     link: { href: "/#collaboration", label: "Team and client views" },

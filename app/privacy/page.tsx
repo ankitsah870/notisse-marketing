@@ -22,6 +22,11 @@ export default function PrivacyPage() {
         comment, the page address without query text, and the element you clicked. Typed form values, password fields
         and credit-card fields are masked automatically before leaving your browser or phone.
       </p>
+      <p>
+        The Chrome extension asks for permission to access all websites. This is so a review can run on whichever
+        website you are reviewing, and so it can take the screenshot that goes with a comment. It adds nothing to a
+        website until you start or resume a review on it.
+      </p>
       <h2>What we collect on this website</h2>
       <p>
         When you join our email list we store your email address and which page you signed up from. When you use the

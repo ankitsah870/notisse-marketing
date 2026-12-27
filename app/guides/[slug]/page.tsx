@@ -40,6 +40,21 @@ function render(b: Block, i: number) {
           ))}
         </ul>
       );
+    case "qa":
+      return (
+        <div key={i} className="!mt-8">
+          <h3 className="text-[1.1875rem] font-medium leading-snug tracking-[-0.01em] text-ink">{b.q}</h3>
+          <p className="mt-2">{b.a}</p>
+          {b.source && (
+            <p className="mt-2 text-sm text-ink-faint">
+              Source:{" "}
+              <Link href={b.source.href} className="underline decoration-ink/30 underline-offset-2 hover:text-ink">
+                {b.source.label}
+              </Link>
+            </p>
+          )}
+        </div>
+      );
     case "needs":
       return (
         <aside key={i} className="rounded-2xl border border-dashed border-electric/50 bg-electric/5 p-5 text-[0.9375rem] text-ink">
