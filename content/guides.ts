@@ -29,7 +29,7 @@ export const guides: Guide[] = [
     title: "How to collect client feedback on a website without screenshots and email threads",
     summary:
       "Feedback on a live website tends to arrive in five places at once. Here is a simple way to keep it in one, and to make each comment point at the exact spot.",
-    published: "2027-01-05",
+    published: "2026-12-31",
     blocks: [
       {
         t: "p",
@@ -114,7 +114,7 @@ export const guides: Guide[] = [
     title: "Vague client feedback: how to turn “make it pop” into a change you can make",
     summary:
       "“Make it pop” is a feeling, not a request. Three questions and a habit of offering choices help you find the real change behind vague comments.",
-    published: "2027-01-05",
+    published: "2026-12-31",
     blocks: [
       {
         t: "p",
@@ -196,7 +196,7 @@ export const guides: Guide[] = [
     title: "How to run a revision round that actually ends",
     summary:
       "Revision rounds drag on when nobody agrees what a round is or who says it is finished. Set the rules before round one and close each round on purpose.",
-    published: "2027-01-05",
+    published: "2026-12-31",
     blocks: [
       {
         t: "p",
