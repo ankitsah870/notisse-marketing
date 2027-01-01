@@ -6,7 +6,7 @@ import { Band, Label } from "@/components/v2/kit";
 import { type Block, isFinished, visibleGuides } from "@/content/guides";
 import { pageMeta, siteUrl } from "@/lib/site";
 
-export const dynamicParams = false;
+export const dynamicParams = true;
 
 export function generateStaticParams() {
   return visibleGuides().map((g) => ({ slug: g.slug }));

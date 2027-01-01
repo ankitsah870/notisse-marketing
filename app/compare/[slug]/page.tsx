@@ -7,7 +7,7 @@ import { CHECKED, comparisons, findComparison } from "@/content/compare";
 import { bookingEmail } from "@/content/payment";
 import { pageMeta } from "@/lib/site";
 
-export const dynamicParams = false;
+export const dynamicParams = true;
 
 export const generateStaticParams = () => comparisons.map((c) => ({ slug: c.slug }));
 
