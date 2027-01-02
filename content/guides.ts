@@ -11,7 +11,7 @@ export type Block =
   | { t: "ul"; items: string[] }
   | { t: "needs"; text: string }
   /** A question a reader would search and a 40–60 word answer. Every fact about Notisse links to the page that states it. */
-  | { t: "qa"; q: string; a: string; source?: { label: string; href: string } };
+  | { t: "qa"; q: string; a: string; source?: { label: string; href: string }; storeLink?: boolean };
 
 export type Guide = {
   slug: string;
@@ -101,6 +101,7 @@ export const guides: Guide[] = [
         q: "Do clients need an account to give feedback on a website?",
         a: "Not with Notisse. A client reviewing a live website installs our Chrome browser extension once, then clicks the spot and writes the comment. For images and PDFs there is nothing to install: they open the link, type a name and start. Other tools differ, so check before you send a link.",
         source: {"label":"Notisse privacy page: what the extension collects","href":"/privacy"},
+        storeLink: true,
       },
       {
         t: "qa",

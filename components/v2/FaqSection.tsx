@@ -6,6 +6,8 @@ export type FaqItem = {
   q: string;
   a: string;
   link?: { href: string; label: string };
+  /** A second link that leaves the site; opens in a new tab. */
+  externalLink?: { href: string; label: string };
 };
 
 /** Editorial FAQ band shared across Home and Pricing so both pages use the exact same typography, spacing, and chevron accordion UI. */
@@ -54,9 +56,14 @@ export function FaqSection({
               </summary>
               <div className="-mt-2 max-w-2xl pb-8 text-base text-ink-soft">
                 <p>{f.a}</p>
-                {f.link && (
-                  <p className="mt-6">
-                    <SecondaryLink href={f.link.href}>{f.link.label}</SecondaryLink>
+                {(f.link || f.externalLink) && (
+                  <p className="mt-6 flex flex-wrap gap-3">
+                    {f.link && <SecondaryLink href={f.link.href}>{f.link.label}</SecondaryLink>}
+                    {f.externalLink && (
+                      <SecondaryLink href={f.externalLink.href} external>
+                        {f.externalLink.label}
+                      </SecondaryLink>
+                    )}
                   </p>
                 )}
               </div>

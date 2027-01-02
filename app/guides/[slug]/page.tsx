@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CtaPair } from "@/components/CtaPair";
 import { Band, Label } from "@/components/v2/kit";
+import { extensionStoreUrl } from "@/content/brand";
 import { type Block, isFinished, visibleGuides } from "@/content/guides";
 import { pageMeta, siteUrl } from "@/lib/site";
 
@@ -49,6 +50,18 @@ function render(b: Block, i: number) {
         <div key={i} className="!mt-8">
           <h3 className="text-[1.1875rem] font-medium leading-snug tracking-[-0.01em] text-ink">{b.q}</h3>
           <p className="mt-2">{b.a}</p>
+          {b.storeLink && (
+            <p className="mt-2 text-sm">
+              <a
+                href={extensionStoreUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline decoration-ink/30 underline-offset-2 hover:text-ink"
+              >
+                Get the Notisse extension on the Chrome Web Store
+              </a>
+            </p>
+          )}
           {b.source && (
             <p className="mt-2 text-sm text-ink-faint">
               Source:{" "}

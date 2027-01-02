@@ -106,12 +106,28 @@ export function Display({
 }
 
 /** Secondary action: an outlined pill the same height as ActionLink, so it reads as a button, not a link. */
-export function SecondaryLink({ href, children, tone = "light" }: { href: string; children: ReactNode; tone?: "light" | "dark" }) {
+export function SecondaryLink({
+  href,
+  children,
+  tone = "light",
+  external = false,
+}: {
+  href: string;
+  children: ReactNode;
+  tone?: "light" | "dark";
+  /** Opens in a new tab, for links that leave the site. */
+  external?: boolean;
+}) {
+  const className = `inline-flex items-center h-12 rounded-full border px-6 text-[0.9375rem] font-medium transition-[background-color,scale] duration-200 active:scale-[0.97] ${tone === "dark" ? "border-white/45 text-white hover:bg-white/10" : "border-ink/15 text-ink hover:bg-ink/[0.04]"}`;
+  if (external) {
+    return (
+      <a href={href} target="_blank" rel="noopener noreferrer" className={className}>
+        {children}
+      </a>
+    );
+  }
   return (
-    <Link
-      href={href}
-      className={`inline-flex items-center h-12 rounded-full border px-6 text-[0.9375rem] font-medium transition-[background-color,scale] duration-200 active:scale-[0.97] ${tone === "dark" ? "border-white/45 text-white hover:bg-white/10" : "border-ink/15 text-ink hover:bg-ink/[0.04]"}`}
-    >
+    <Link href={href} className={className}>
       {children}
     </Link>
   );

@@ -1,4 +1,6 @@
 import { tagline } from "@/content/brand";
+import { comparisons } from "@/content/compare";
+import { guides, isFinished } from "@/content/guides";
 import { offer } from "@/content/offer";
 import { siteUrl } from "@/lib/site";
 
@@ -23,5 +25,11 @@ ${tagline} Notisse collects clear client feedback on websites, web apps, Android
 - ${siteUrl}/product
 - ${siteUrl}/use-cases
 - ${siteUrl}/pricing
+
+## Guides
+${guides.filter(isFinished).map((g) => `- ${g.title}: ${siteUrl}/guides/${g.slug}`).join("\n")}
+
+## Comparisons
+${comparisons.map((c) => `- ${siteUrl}/compare/${c.slug}`).join("\n")}
 `);
 }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { extensionStoreUrl } from "@/content/brand";
 import type { AudienceSlug } from "@/content/audiences";
 import { ArrowUpRightIcon, LockIcon } from "../../icons";
 import { CtaPair } from "../../CtaPair";
@@ -170,6 +171,7 @@ export const faqs: FaqItem[] = [
     q: "Do my clients need to install anything?",
     a: "To review a live website or web app, your client installs the Notisse browser extension for Chrome once. Images and PDFs need nothing installed: they open your link, type a name and start.",
     link: { href: "/product#websites", label: "Website reviews" },
+    externalLink: { href: extensionStoreUrl, label: "Get the Chrome extension" },
   },
   {
     q: "Can clients see internal notes?",
