@@ -56,7 +56,7 @@ export async function POST(req: Request) {
       })).ok;
     }
 
-    if (!alertOk) console.error(`[waitlist-alert-failed] ${email} (${source ?? "unknown"}) stored=${Boolean(result)}`);
+    if (!alertOk) console.error("[waitlist-alert-failed]", { stored: Boolean(result) });
     // Never tell a visitor "done" when the address was neither stored nor emailed to us.
     if (!result && !alertOk && process.env.NODE_ENV === "production") {
       return NextResponse.json({ error: "We couldn't save your email just now. Try again in a moment." }, { status: 503 });
@@ -67,8 +67,8 @@ export async function POST(req: Request) {
       founding: result?.founding ?? true,
       spotsLeft: result?.spotsLeft ?? null,
     });
-  } catch (err) {
-    console.error("[waitlist]", err);
+  } catch {
+    console.error("[waitlist]");
     return NextResponse.json(
       { error: "We couldn't save your email just now. Try again in a moment." },
       { status: 500 },

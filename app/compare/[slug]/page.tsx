@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!c) return {};
   return pageMeta(
     `/compare/${c.slug}`,
-    `Notisse and ${c.name}: what each says on its own pages`,
+    `Notisse vs ${c.name}: website feedback tools compared`,
     `A side-by-side of Notisse and ${c.name}: what can be reviewed, client accounts, free options and prices, from each product’s own public pages. Checked ${CHECKED}.`,
   );
 }

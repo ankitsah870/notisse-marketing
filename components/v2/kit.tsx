@@ -9,11 +9,11 @@ import { maskWords } from "../ui";
 
 /** Abstract artworks from Unsplash (credited in the v2 footer). */
 export const art = {
-  ribbons: { src: "https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=2400&q=80", credit: "Richard Horvath" },
-  blur: { src: "https://images.unsplash.com/photo-1653417335247-1855d21f45d3?auto=format&fit=crop&w=2000&q=80", credit: "Pawel Czerwinski" },
-  curves: { src: "https://images.unsplash.com/photo-1796282789087-51915ac58eac?auto=format&fit=crop&w=2400&q=80", credit: "Veli Batuhan Aytaç" },
-  streaks: { src: "https://images.unsplash.com/photo-1748885105100-362f9b7bddfe?auto=format&fit=crop&w=2400&q=80", credit: "Alexander X." },
-  deep: { src: "https://images.unsplash.com/photo-1690321607902-d97c4b909a23?auto=format&fit=crop&w=2400&q=80", credit: "Martin Martz" },
+  ribbons: { src: "https://images.unsplash.com/photo-1620121692029-d088224ddc74?fm=webp&fit=crop&w=2400&q=80", credit: "Richard Horvath" },
+  blur: { src: "https://images.unsplash.com/photo-1653417335247-1855d21f45d3?fm=webp&fit=crop&w=2000&q=80", credit: "Pawel Czerwinski" },
+  curves: { src: "https://images.unsplash.com/photo-1796282789087-51915ac58eac?fm=webp&fit=crop&w=2400&q=80", credit: "Veli Batuhan Aytaç" },
+  streaks: { src: "https://images.unsplash.com/photo-1748885105100-362f9b7bddfe?fm=webp&fit=crop&w=2400&q=80", credit: "Alexander X." },
+  deep: { src: "https://images.unsplash.com/photo-1690321607902-d97c4b909a23?fm=webp&fit=crop&w=2400&q=80", credit: "Martin Martz" },
 } as const;
 
 /**

@@ -10,7 +10,7 @@ export function pageMeta(path: string, title: string, description: string, absol
     title: { absolute: full },
     description,
     alternates: { canonical: path },
-    openGraph: { type: "website", siteName: "Notisse", title: full, description, url: path, images: ["/opengraph-image"] },
-    twitter: { card: "summary_large_image", title: full, description, images: ["/opengraph-image"] },
+    openGraph: { type: "website", siteName: "Notisse", title: full, description, url: path, images: ["/notisse-social-preview.png"] },
+    twitter: { card: "summary_large_image", title: full, description, images: ["/notisse-social-preview.png"] },
   };
 }

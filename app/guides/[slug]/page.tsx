@@ -17,7 +17,11 @@ const find = (slug: string) => visibleGuides().find((g) => g.slug === slug);
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const g = find((await params).slug);
   if (!g) return {};
-  const meta = pageMeta(`/guides/${g.slug}`, g.title, g.summary);
+  const seoTitles: Record<string, string> = {
+    "collect-website-feedback-from-clients": "How to collect website feedback from clients",
+    "vague-client-feedback": "How to handle vague client feedback",
+  };
+  const meta = pageMeta(`/guides/${g.slug}`, seoTitles[g.slug] ?? g.title, g.summary);
   // A draft must never be indexed, even if a preview build shows it.
   return isFinished(g) ? meta : { ...meta, robots: { index: false, follow: false } };
 }

@@ -21,7 +21,7 @@ function supabase() {
 export async function joinFounding(email: string, source?: string): Promise<JoinResult | null> {
   const sb = supabase();
   if (!sb) {
-    console.info(`[waitlist] ${email} (${source ?? "unknown"}). Supabase not configured; not stored.`);
+    console.info("[waitlist] Supabase not configured");
     return null;
   }
   const res = await fetch(`${sb.url}/rest/v1/rpc/join_founding_100`, {
@@ -32,7 +32,7 @@ export async function joinFounding(email: string, source?: string): Promise<Join
     signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
   });
   if (!res.ok) {
-    throw new Error(`join_founding_100 failed with ${res.status}: ${await res.text()}`);
+    throw new Error(`join_founding_100 failed with ${res.status}`);
   }
   const data = (await res.json()) as { founding: boolean; spots_left: number };
   return { founding: data.founding, spotsLeft: data.spots_left };

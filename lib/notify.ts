@@ -119,10 +119,10 @@ export async function sendFounderAlert(msg: NotifyMessage): Promise<AlertResult>
       } else {
         const errText = await res.text().catch(() => "");
         if (res.status === 400 && /replyto|email/i.test(errText)) rejectedEmail = true;
-        console.error("[notify-brevo]", res.status, errText);
+        console.error("[notify-brevo]", res.status);
       }
-    } catch (err) {
-      console.error("[notify-brevo]", err);
+    } catch {
+      console.error("[notify-brevo]");
     }
   }
 
@@ -143,9 +143,9 @@ export async function sendFounderAlert(msg: NotifyMessage): Promise<AlertResult>
       });
       const data = (await res.json().catch(() => ({}))) as { success?: boolean };
       if (res.ok && data.success) delivered = true;
-      else console.error("[notify-web3forms]", res.status, data);
-    } catch (err) {
-      console.error("[notify-web3forms]", err);
+      else console.error("[notify-web3forms]", res.status);
+    } catch {
+      console.error("[notify-web3forms]");
     }
   }
 
@@ -177,10 +177,10 @@ export async function sendFounderAlert(msg: NotifyMessage): Promise<AlertResult>
         if ((res.status === 400 || res.status === 422) && /reply_to|validation_error/i.test(errText)) {
           rejectedEmail = true;
         }
-        console.error("[notify-resend]", res.status, errText);
+        console.error("[notify-resend]", res.status);
       }
-    } catch (err) {
-      console.error("[notify-resend]", err);
+    } catch {
+      console.error("[notify-resend]");
     }
   }
 
@@ -194,8 +194,8 @@ export async function sendFounderAlert(msg: NotifyMessage): Promise<AlertResult>
         signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
       });
       if (res.ok) delivered = true;
-    } catch (err) {
-      console.error("[notify-webhook]", err);
+    } catch {
+      console.error("[notify-webhook]");
     }
   }
 

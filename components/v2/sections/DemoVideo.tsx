@@ -13,7 +13,7 @@ export function DemoVideo() {
         controls
         playsInline
         preload="none"
-        poster="/demo/notisse-demo-poster.jpg"
+        poster="/demo/notisse-demo-poster.webp"
         aria-describedby="demo-steps"
       >
         <source src="/demo/notisse-demo.mp4" type="video/mp4" />

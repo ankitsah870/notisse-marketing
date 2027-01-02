@@ -1,5 +1,5 @@
 /** Photography from Unsplash (free to use). Credits are listed in the footer. */
-const unsplash = (id: string) => `https://images.unsplash.com/${id}`;
+const unsplash = (id: string) => `https://images.unsplash.com/${id}?fm=webp&q=80`;
 
 export type Photo = { src: string; alt: string; credit: string };
 

@@ -20,6 +20,7 @@ const nextConfig: NextConfig = {
   // A lockfile higher up the folder tree would otherwise be picked as the workspace root.
   outputFileTracingRoot: path.join(__dirname),
   images: {
+    formats: ["image/webp"],
     remotePatterns: [{ protocol: "https", hostname: "images.unsplash.com" }],
   },
   // V2 used to live under /v2 of the first site; links shared from that time still land on the right page.

@@ -63,7 +63,7 @@ export async function POST(req: Request) {
 
   if (!hasAlertChannel()) {
     const fallbackMailto = bookingUrl(subject, [`Name: ${name}`, `Reply email: ${email}`, "", message]);
-    console.error(`[contact-lost-risk] no mail channel set. ${subject} <${email}>\n${message}`);
+    console.error("[contact-lost-risk] no mail channel set");
     return NextResponse.json(
       {
         fallback: true,
@@ -97,7 +97,7 @@ export async function POST(req: Request) {
     );
   }
   if (!sent.ok) {
-    console.error(`[contact-lost-risk] mail send failed. ${subject} <${email}>\n${message}`);
+    console.error("[contact-lost-risk] mail send failed");
     const fallbackMailto = bookingUrl(subject, [`Name: ${name}`, `Reply email: ${email}`, "", message]);
     return NextResponse.json(
       {
