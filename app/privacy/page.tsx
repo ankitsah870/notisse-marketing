@@ -27,6 +27,10 @@ export default function PrivacyPage() {
         website you are reviewing, and so it can take the screenshot that goes with a comment. It adds nothing to a
         website until you start or resume a review on it.
       </p>
+      <p>
+        The Notisse extension&apos;s use of information complies with the Chrome Web Store User Data Policy, including
+        the Limited Use requirements.
+      </p>
       <h2>What we collect on this website</h2>
       <p>
         When you join our email list we store your email address and which page you signed up from. When you use the
